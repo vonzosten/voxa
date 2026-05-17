@@ -1,0 +1,6 @@
+[submodule "firmware"]
+	path = firmware
+	url = git@github.com:vonzosten/voxa-firmware.git
+[submodule "server"]
+	path = server
+	url = git@github.com:vonzosten/voxa-server.git
